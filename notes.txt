@@ -1,1 +1,2 @@
 "Hello Git Assignment" 
+"This is a new update in feature branch" 
